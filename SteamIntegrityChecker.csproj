@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType> <!-- makes this an executable -->
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>true</ImplicitUsings>
+        <Nullable>enable</Nullable> <!-- yeah, i learned to code in C, if you take away my nullables i will steal your nose -->
+		<SelfContained>false</SelfContained> <!-- just use the runtime, one time install for all other .NET10 applications -->
+		<PublishSingleFile>true</PublishSingleFile> <!-- i just want a single file, it's easier to move around -->
+		<PublishTrimmed>false</PublishTrimmed> <!-- i swear to god, if i see a trim related error one more time -->
+		<RootNamespace>SteamIntegrityChecker</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Gameloop.Vdf" Version="0.6.2" /> <!-- makes it easier for me -->
+      <PackageReference Include="SteamKit2" Version="3.4.0" /> <!-- actually goated framework for steam, but sadly only for C# -->
+    </ItemGroup>
+
+</Project>
